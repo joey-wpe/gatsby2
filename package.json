@@ -7,7 +7,7 @@
   "scripts": {
     "build": "gatsby build",
     "develop": "gatsby develop",
-    "start": "gatsby develop",
+    "start": "gatsby serve",
     "serve": "gatsby serve",
     "test-server": "node test-server.js",
     "clean": "gatsby clean",
