@@ -7,7 +7,7 @@
   "scripts": {
     "build": "GATSBY_CPU_COUNT=1 gatsby build",
     "develop": "gatsby develop",
-    "start": "node server.js",
+    "start": "gatsby serve -H 0.0.0.0 -p 8080",
     "serve": "gatsby serve",
     "test-server": "node test-server.js",
     "clean": "gatsby clean",
