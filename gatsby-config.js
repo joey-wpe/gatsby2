@@ -9,6 +9,7 @@
  */
 module.exports = {
   plugins: [],
-  // Ensure adapter for Node.js deployment
-  adapter: undefined, // Use default Node.js adapter
+  flags: {
+    DEV_SSR: false,
+  },
 }
