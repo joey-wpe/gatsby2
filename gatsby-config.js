@@ -8,7 +8,7 @@
  * @type {import('gatsby').GatsbyConfig}
  */
 module.exports = {
-  plugins: [],
+  plugins: [`gatsby-plugin-gatsby-cloud`],
   flags: {
     DEV_SSR: false,
   },
